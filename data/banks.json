@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-31T19:32:59.428644+08:00",
+ "fetched": "2027-01-01T02:59:28.167806+08:00",
  "bot": {
   "t": "2026-12-31T19:26:00+08:00",
   "spot": {
@@ -129,7 +129,8 @@
     4.869,
     5.031
    ]
-  }
+  },
+  "error": "HTTP Error 403: Forbidden"
  },
  "mega": {
   "error": "The read operation timed out"
